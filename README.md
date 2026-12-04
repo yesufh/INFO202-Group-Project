@@ -8,7 +8,7 @@ Group Web Development Project at Virginia Commonwealth University.
 
 The website allows users to search for meals, discover different
 cuisines, and view ingredients and cooking instructions using
-real-time data from a public API.
+live data from a public API.
 
 ## Website Features
 
@@ -69,18 +69,33 @@ external libraries.
 
 No additional software or personal API key is required.
 
-## Group Members
+## Group Members and Assigned Responsibilities
 
 ### Yesuf Hassen
-- Website development
-- API integration
-- JavaScript and AJAX
-- Responsive design
-- Project documentation
+
+Role: Web Developer and API Integration
+
+- Homepage development.
+- Recipe search page development.
+- JavaScript and jQuery functionality.
+- TheMealDB API integration.
 
 ### Daniel Mulugeta
-- Project team member
-- Individual contributions to be confirmed
+
+Role: Web Designer and Quality Assurance
+
+- Contact page development.
+- Group members page development.
+- CSS styling and responsive design.
+- Website testing and documentation.
+
+## Team Collaboration
+
+The project responsibilities are divided between both team
+members, with a focus on website functionality, design,
+documentation, and user experience.
+
+Final individual contributions will be confirmed before submission.
 
 ## Limitations
 
@@ -90,5 +105,7 @@ Messages are not transmitted or stored in a database.
 ## Course Information
 
 Virginia Commonwealth University
+
 INFO 202 - Group Web Development Project
+
 Fall 2026
