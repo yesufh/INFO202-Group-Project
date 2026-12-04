@@ -16,16 +16,16 @@ $(document).ready(function () {
 
         $("#searchMessage").text("Searching for recipes...");
 
-        // Retrieve live data from TheMealDB API
+        // Retrieve live data from DummyJSON Recipes API
         $.ajax({
-            url: "https://www.themealdb.com/api/json/v1/1/search.php",
+            url: "https://dummyjson.com/recipes/search",
             method: "GET",
-            data: { s: mealName },
+            data: { q: mealName },
             dataType: "json",
 
             success: function (data) {
 
-                if (!data.meals) {
+                if (!data.recipes || data.recipes.length === 0) {
                     $("#searchMessage").text(
                         "No recipes found. Try another meal name."
                     );
@@ -33,46 +33,48 @@ $(document).ready(function () {
                 }
 
                 $("#searchMessage").text(
-                    data.meals.length + " recipe(s) found."
+                    data.recipes.length + " recipe(s) found."
                 );
 
-                $.each(data.meals, function (index, meal) {
+                $.each(data.recipes, function (index, meal) {
 
                     let ingredients = "";
+                    let instructions = "";
 
-                    // Collect ingredients and measurements
-                    for (let i = 1; i <= 20; i++) {
-                        let ingredient = meal["strIngredient" + i];
-                        let measure = meal["strMeasure" + i];
+                    $.each(meal.ingredients, function (i, ingredient) {
+                        ingredients += "<li>" + ingredient + "</li>";
+                    });
 
-                        if (ingredient && ingredient.trim() !== "") {
-                            ingredients += "<li>" +
-                                (measure || "") + " " +
-                                ingredient + "</li>";
-                        }
-                    }
+                    $.each(meal.instructions, function (i, instruction) {
+                        instructions += "<li>" + instruction + "</li>";
+                    });
 
-                    // Create a recipe card
+                    // Create recipe cards
                     let card = `
                         <div class="col-md-6 col-lg-4">
                             <div class="card h-100 recipe-card">
-                                <img src="${meal.strMealThumb}"
+                                <img src="${meal.image}"
                                      class="card-img-top"
-                                     alt="${meal.strMeal}">
+                                     alt="${meal.name}">
 
                                 <div class="card-body">
                                     <h4 class="card-title">
-                                        ${meal.strMeal}
+                                        ${meal.name}
                                     </h4>
 
                                     <p>
-                                        <strong>Category:</strong>
-                                        ${meal.strCategory}
+                                        <strong>Cuisine:</strong>
+                                        ${meal.cuisine}
                                     </p>
 
                                     <p>
-                                        <strong>Cuisine:</strong>
-                                        ${meal.strArea}
+                                        <strong>Difficulty:</strong>
+                                        ${meal.difficulty}
+                                    </p>
+
+                                    <p>
+                                        <strong>Cooking Time:</strong>
+                                        ${meal.cookTimeMinutes} minutes
                                     </p>
 
                                     <button class="btn btn-success"
@@ -88,8 +90,7 @@ $(document).ready(function () {
                                         <ul>${ingredients}</ul>
 
                                         <h5>Instructions</h5>
-                                        <p>${meal.strInstructions}</p>
-
+                                        <ol>${instructions}</ol>
                                     </div>
                                 </div>
                             </div>
