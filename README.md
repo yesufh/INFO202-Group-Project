@@ -1,38 +1,31 @@
 
-# MealFinder
+# MealFinder – INFO 202 Group Project
 
 ## Project Overview
 
-MealFinder is a recipe discovery website developed for the INFO 202
-Group Web Development Project at Virginia Commonwealth University.
+MealFinder is a responsive recipe discovery website developed
+for the INFO 202 Web Development Group Project at Virginia
+Commonwealth University.
 
-The website allows users to search for meals, discover different
-cuisines, and view ingredients and cooking instructions using
-live data from a public API.
+The website allows users to search for recipes, explore
+different cuisines, and view ingredients and cooking
+instructions using a public API.
 
-## Website Features
+## Live Website
 
-- Home page introducing the website and its services.
-- Recipe search using live API data.
-- Recipe cards displaying meal images, categories, and cuisines.
-- Expandable ingredient lists and cooking instructions.
-- Contact form with input validation.
-- Group members page.
-- Responsive design for desktop and mobile devices.
-- Error handling for unsuccessful searches.
+https://yesufh.github.io/INFO202-Group-Project/
 
-## API Used
+## Features
 
-TheMealDB API
-
-API Documentation:
-https://www.themealdb.com/api.php
-
-API Endpoint:
-https://www.themealdb.com/api/json/v1/1/search.php?s=chicken
-
-The website uses jQuery and AJAX to retrieve recipe information
-dynamically from TheMealDB API.
+- Responsive homepage
+- Dynamic recipe search
+- Public API integration
+- Recipe images and cuisine information
+- Ingredients and cooking instructions
+- Contact form with validation
+- Group members page
+- Responsive navigation menu
+- Error handling for unsuccessful searches
 
 ## Technologies Used
 
@@ -41,13 +34,29 @@ dynamically from TheMealDB API.
 - JavaScript
 - jQuery
 - AJAX
-- Bootstrap 5
 - JSON
+- Bootstrap 5
 - GitHub
+- GitHub Pages
 
-## Project Files
+## Public API
 
-- index.html - Home page
+This project uses the DummyJSON Recipes API to retrieve
+recipe information dynamically through AJAX requests.
+
+API Documentation:
+https://dummyjson.com/docs/recipes
+
+Example API Endpoint:
+https://dummyjson.com/recipes/search?q=chicken
+
+The API provides recipe names, images, ingredients,
+cooking instructions, cuisines, difficulty levels,
+and cooking times.
+
+## Project Structure
+
+- index.html - Homepage
 - search.html - Recipe search page
 - contact.html - Contact form
 - team.html - Group members page
@@ -55,57 +64,35 @@ dynamically from TheMealDB API.
 - script.js - API integration and form validation
 - README.md - Project documentation
 
-## Setup Instructions
+## Group Members
 
-1. Download or clone the GitHub repository.
-2. Open index.html in a web browser.
-3. Navigate to the Search page.
-4. Enter a meal name such as chicken, pasta, or pizza.
-5. Click Search to retrieve recipe information.
-6. Click View Recipe to display ingredients and instructions.
+- Yesuf Hassen
+- Daniel Mulugeta
 
-An internet connection is required to access the API and
-external libraries.
+## Project Responsibilities
 
-No additional software or personal API key is required.
+Project responsibilities include website development,
+API integration, responsive styling, documentation,
+testing, and deployment.
 
-## Group Members and Assigned Responsibilities
+Individual contributions should reflect the work
+completed by each group member.
 
-### Yesuf Hassen
+## How to Use
 
-Role: Web Developer and API Integration
+1. Open the live website.
+2. Navigate to the Search page.
+3. Enter a recipe name such as chicken, pizza, or pasta.
+4. Click Search.
+5. Select View Recipe to display ingredients and instructions.
 
-- Homepage development.
-- Recipe search page development.
-- JavaScript and jQuery functionality.
-- TheMealDB API integration.
+## Deployment
 
-### Daniel Mulugeta
-
-Role: Web Designer and Quality Assurance
-
-- Contact page development.
-- Group members page development.
-- CSS styling and responsive design.
-- Website testing and documentation.
-
-## Team Collaboration
-
-The project responsibilities are divided between both team
-members, with a focus on website functionality, design,
-documentation, and user experience.
-
-Final individual contributions will be confirmed before submission.
-
-## Limitations
-
-The contact form demonstrates client-side validation.
-Messages are not transmitted or stored in a database.
+The website is hosted using GitHub Pages and deployed
+automatically through GitHub Actions.
 
 ## Course Information
 
 Virginia Commonwealth University
-
-INFO 202 - Group Web Development Project
-
+INFO 202 – Web Development Group Project
 Fall 2026
