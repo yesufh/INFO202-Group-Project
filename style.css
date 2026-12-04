@@ -1,0 +1,221 @@
+
+/* General Website Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f8f4;
+    color: #333333;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #183d32 !important;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.nav-link {
+    font-size: 16px;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: #a8dfb5 !important;
+}
+
+.nav-link.active {
+    font-weight: bold;
+}
+
+/* Homepage Hero Section */
+.hero {
+    background: linear-gradient(135deg, #183d32, #387c52);
+    color: white;
+    padding: 90px 20px !important;
+}
+
+.hero h1 {
+    font-size: 46px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    font-size: 20px;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5 {
+    font-weight: bold;
+}
+
+main h1 {
+    margin-bottom: 15px;
+}
+
+h2, h3 {
+    color: #183d32;
+}
+
+/* Images */
+.img-fluid {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+}
+
+/* Buttons */
+.btn-success {
+    background-color: #287a48;
+    border-color: #287a48;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+.btn-success:hover {
+    background-color: #183d32;
+    border-color: #183d32;
+}
+
+.hero .btn-success {
+    background-color: white;
+    color: #183d32;
+    border-color: white;
+}
+
+.hero .btn-success:hover {
+    background-color: #dceee0;
+}
+
+/* Cards */
+.card {
+    border: 1px solid #e2e8e2;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* Recipe Search Results */
+.recipe-card img {
+    height: 230px;
+    object-fit: cover;
+}
+
+.recipe-card .card-title {
+    color: #183d32;
+    margin-bottom: 15px;
+}
+
+.recipe-card p {
+    line-height: 1.6;
+}
+
+.recipe-card ul {
+    padding-left: 20px;
+}
+
+#searchMessage {
+    font-weight: bold;
+    color: #387c52;
+    margin: 20px 0;
+}
+
+/* Contact Form */
+.form-control {
+    border-radius: 8px;
+    padding: 12px;
+    border: 1px solid #cccccc;
+}
+
+.form-control:focus {
+    border-color: #387c52;
+    box-shadow: 0 0 5px rgba(56, 124, 82, 0.3);
+}
+
+.form-label {
+    font-weight: bold;
+}
+
+#contactMessage {
+    color: #287a48;
+    font-weight: bold;
+}
+
+/* Team Members */
+.team-card {
+    background-color: white;
+}
+
+.team-avatar {
+    width: 100px;
+    height: 100px;
+    background-color: #183d32;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.team-card p {
+    line-height: 1.7;
+}
+
+/* Footer */
+footer {
+    background-color: #183d32 !important;
+    padding: 20px !important;
+    font-size: 14px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .hero {
+        padding: 60px 15px !important;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+
+    .recipe-card img {
+        height: 220px;
+    }
+
+    .team-card {
+        margin-bottom: 15px;
+    }
+}
